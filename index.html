@@ -2,300 +2,258 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kartikay Agarwal — Infrastructure, Backend & AI Systems</title>
-  <meta name="description" content="Kartikay Agarwal — B.Tech CSE (AI & Data Engineering) at VIT Vellore. Builds self-hosted infrastructure, backend systems and LLM pipelines.">
-  <meta property="og:title" content="Kartikay Agarwal — Portfolio">
-  <meta property="og:description" content="Self-hosted infrastructure, backend systems and LLM pipelines.">
-  <meta name="theme-color" content="#faf8f4">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kartikay Agarwal | Infrastructure, backend and AI systems</title>
+  <meta name="description" content="Kartikay Agarwal builds self-hosted infrastructure, backends and LLM pipelines. Open to internships, freelance projects and collaborations.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kartikay.xyz/">
+  <meta property="og:title" content="Kartikay Agarwal: infrastructure, backends and AI pipelines">
+  <meta property="og:description" content="Open to internships, freelance projects and collaborations.">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#0b3d32">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b3d32'/%3E%3Cpath d='M16 0v8' stroke='%23ffd23f' stroke-width='5'/%3E%3Crect x='8' y='7' width='16' height='13' rx='3' fill='%23ffd23f'/%3E%3Crect x='13' y='20' width='6' height='8' rx='1' fill='%23e9f1ec'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap" rel="stylesheet">
+  <!-- Bump ?v= whenever these files change: vercel.json caches them for a year. -->
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="script.js?v=4" defer></script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href="#top">Kartikay Agarwal</a>
-      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
-      <nav id="nav" aria-label="Primary">
-        <a href="#work">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="#more">Also built</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
+      <nav aria-label="Primary">
+        <a class="wide" href="#work">Work</a>
+        <a class="wide" href="#experience">Experience</a>
+        <a class="wide" href="#skills">Skills</a>
+        <a class="btn btn-light" href="#contact">Contact me</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="hero wrap">
-      <p class="eyebrow">B.Tech CSE · AI &amp; Data Engineering · VIT Vellore · Class of 2028</p>
-      <h1>I build the infrastructure, backends and AI pipelines that products run on.</h1>
-      <p class="lede">
-        I run my own production-style stack end to end &mdash; identity, orchestration, mesh networking, monitoring &mdash;
-        and use it to ship client-facing systems: LLM fine-tuning and serving, analytics platforms and data tooling.
-        Currently a Software Engineering Intern at LMX Labs.
-      </p>
-      <div class="cta">
-        <a class="btn primary" href="#work">See selected work</a>
-        <a class="btn" href="#contact">Get in touch</a>
-      </div>
-      <dl class="facts">
-        <div><dt>Focus</dt><dd>Self-hosted infra, backend, LLM systems</dd></div>
-        <div><dt>Now</dt><dd>Intern @ LMX Labs (since Jul 2026)</dd></div>
-        <div><dt>Leads</dt><dd>Operations @ HexoForge; Software Innovations @ IIC</dd></div>
-        <div><dt>Base</dt><dd>Vellore, India · from Agra</dd></div>
-      </dl>
-    </section>
-
-    <!-- SELECTED WORK -->
-    <section id="work" class="wrap section">
-      <header class="section-head">
-        <p class="eyebrow">01 — Selected work</p>
-        <h2>Systems I've designed, run and debugged</h2>
-      </header>
-
-      <article class="case">
-        <div class="case-meta">
-          <span class="num">01</span>
-          <span class="tag">Infrastructure</span>
-        </div>
-        <div class="case-body">
-          <h3>HexoForge — a self-hosted platform stack</h3>
-          <p>
-            A bare-metal deployment platform I operate myself: Dokploy on Docker Swarm with Traefik, ingress through
-            Cloudflare Tunnel, and a self-hosted NetBird mesh VPN. Authentik provides single sign-on (OIDC/SAML) across
-            Vaultwarden, Forgejo, LiteLLM, Beszel and NetBird, with automated backups to MinIO and a
-            Grafana + Loki + Promtail logging stack.
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>I build the infrastructure, backends and AI pipelines that products run on.</h1>
+          <p class="lede">I run my own production-style stack end to end, and use it to ship client-facing systems. Computer science student at VIT Vellore, open to internships and freelance projects.</p>
+          <p class="hero-links">
+            <a href="#work">See the work</a>
+            <a href="https://github.com/kartikay-agarwal" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/kartikay-agarwal-15b230332/" target="_blank" rel="noopener">LinkedIn</a>
           </p>
-          <p>
-            The interesting part is the failures: recovering from Docker network corruption with a full Swarm
-            re-initialisation, fixing tunnel packet loss by forcing HTTP/2 transport, untangling NetBird DNS and ICE
-            issues, and restoring email deliverability under DMARC enforcement.
-          </p>
-          <ul class="chips"><li>Docker Swarm</li><li>Traefik</li><li>Authentik</li><li>NetBird</li><li>Cloudflare Tunnel</li><li>MinIO</li><li>Grafana / Loki</li></ul>
         </div>
-      </article>
 
-      <article class="case">
-        <div class="case-meta">
-          <span class="num">02</span>
-          <span class="tag">LLM / ML</span>
-        </div>
-        <div class="case-body">
-          <h3>LLM fine-tuning &amp; serving pipeline</h3>
-          <p>
-            Fine-tuned a Gemma 4 12B model on ~530 call transcripts across an 8×H200 cluster using Unsloth and TRL,
-            taking training loss from 2.56 to 0.22. Fine-tuned LoRA adapters are served through vLLM on a GH200
-            (96 GB) inference box with 3.5 TB of NVMe for model storage. I also evaluated H100 SXM vs GH200 for a 32B
-            support-chatbot workload and tracked ARM/aarch64 tooling gaps (LLaMA-Factory as the Unsloth alternative).
-          </p>
-          <ul class="chips"><li>PyTorch</li><li>Unsloth / TRL</li><li>torchrun</li><li>vLLM</li><li>LoRA</li><li>JSONL datasets</li></ul>
-        </div>
-      </article>
-
-      <article class="case">
-        <div class="case-meta">
-          <span class="num">03</span>
-          <span class="tag">LLM evaluation</span>
-        </div>
-        <div class="case-body">
-          <h3>Mortgage-screening assistant &amp; LLM observability</h3>
-          <p>
-            Prompt-engineered and evaluated a screening assistant for a US mortgage lender, iterating the system prompt
-            against automated evaluation runs (an LLM judge plus an auto-grader) to fix rate-refusal, opt-out handling and
-            suggestion-collapse failures. Traces flow into self-hosted Langfuse and PostHog, with Grafana dashboards over
-            ClickHouse for debugging production behaviour.
-          </p>
-          <ul class="chips"><li>Prompt engineering</li><li>LLM-as-judge</li><li>Langfuse</li><li>PostHog</li><li>ClickHouse</li><li>Grafana</li></ul>
-        </div>
-      </article>
-
-      <article class="case">
-        <div class="case-meta">
-          <span class="num">04</span>
-          <span class="tag">Data platform</span>
-        </div>
-        <div class="case-body">
-          <h3>Hexo — marketing analytics on Appwrite</h3>
-          <p>
-            A Meta-ads analytics platform on self-hosted Appwrite: a redesigned schema
-            (<code>meta_insights</code>, <code>ad_creative</code>, <code>ad_summary</code>), ingestion through the Meta
-            Marketing API including video assets, and automated Excel report generation. When Appwrite 1.8.0's SDK
-            mishandled <code>equal</code> filters, I worked around it with fetch-all plus in-memory filtering.
-          </p>
-          <ul class="chips"><li>Appwrite</li><li>Meta Marketing API</li><li>Python</li><li>Excel reporting</li></ul>
-        </div>
-      </article>
-
-      <article class="case">
-        <div class="case-meta">
-          <span class="num">05</span>
-          <span class="tag">Systems admin</span>
-        </div>
-        <div class="case-body">
-          <h3>Multi-user Windows Server 2025 environment</h3>
-          <p>
-            A shared Windows Server 2025 RDP host for a group of users, extended past the default two-session limit,
-            with LDAP authentication through Authentik (pGina), monitoring scripts, and a migration that included
-            repairing broken NTFS ACLs to recover user profiles.
-          </p>
-          <ul class="chips"><li>Windows Server</li><li>RDP</li><li>LDAP</li><li>PowerShell</li></ul>
-        </div>
-      </article>
-
-      <article class="case">
-        <div class="case-meta">
-          <span class="num">06</span>
-          <span class="tag">Game dev</span>
-        </div>
-        <div class="case-body">
-          <h3>Data-center tycoon (Godot)</h3>
-          <p>
-            A 3D data-center management game: rack and server placement on a grid, cabling with switches and patch
-            panels, airflow and cooling, power and UPS, contracts, employees and an economy layer. Being rebuilt from scratch in Godot with entirely new code, with Steam as
-            the target.
-          </p>
-          <ul class="chips"><li>Godot</li><li>Simulation</li><li>Economy design</li></ul>
-        </div>
-      </article>
-
-      <article class="case">
-        <div class="case-meta">
-          <span class="num">07</span>
-          <span class="tag">Hardware</span>
-        </div>
-        <div class="case-body">
-          <h3>Cyberpunk desk clock</h3>
-          <p>
-            A desk clock built around an NXP FRDM-MCXN947 (dual Cortex-M33) and a DS3231 RTC, in an FDM-printed
-            retro-futuristic enclosure. After weighing Nixie, VFD and 7-segment options, I moved from Nixie tubes
-            (hard to source in India) to VFD tubes.
-          </p>
-          <ul class="chips"><li>Embedded C</li><li>NXP MCX</li><li>DS3231</li><li>VFD</li><li>3D printing</li></ul>
-        </div>
-      </article>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="wrap section">
-      <header class="section-head">
-        <p class="eyebrow">02 — Experience &amp; leadership</p>
-        <h2>Where I've been building</h2>
-      </header>
-      <ol class="timeline">
-        <li>
-          <span class="when">Current role</span>
-          <div>
-            <h3>Head of Operations · HexoForge</h3>
-            <p>
-              Run operations for HexoForge, the self-hosted infrastructure and software venture: the platform stack
-              behind its client deployments, identity and access, monitoring, backups and incident response.
-            </p>
+        <div class="stage" id="stage" role="group" aria-label="Choose what you need and an email to Kartikay is drafted for you">
+          <svg class="cables" id="cables" aria-hidden="true"></svg>
+          <button class="plug sky" type="button" aria-pressed="false" data-need="backend"><i class="neck"></i><span>Backend</span><i class="tip"></i></button>
+          <button class="plug yellow" type="button" aria-pressed="false" data-need="infra"><i class="neck"></i><span>Infra</span><i class="tip"></i></button>
+          <button class="plug pink" type="button" aria-pressed="false" data-need="ai"><i class="neck"></i><span>AI / LLM</span><i class="tip"></i></button>
+          <button class="plug orange" type="button" aria-pressed="false" data-need="role"><i class="neck"></i><span>Hiring</span><i class="tip"></i></button>
+          <div class="box">
+            <div class="sockets" aria-hidden="true"><i class="sky"></i><i class="yellow"></i><i class="pink"></i><i class="orange"></i></div>
+            <p class="draft" id="draft" aria-live="polite">Plug in what you need. I’ll draft the email.</p>
+            <div class="box-actions">
+              <a class="btn btn-dark" data-mailto href="mailto:kartikayagarwal10@gmail.com">Email me</a>
+              <button class="btn btn-line" type="button" data-copy="address">Copy my address</button>
+            </div>
           </div>
-        </li>
-        <li>
-          <span class="when">Jul 2026 — Present</span>
-          <div>
-            <h3>Software Engineering Intern · LMX Labs</h3>
-            <p>Working on production software as part of the engineering team.</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">Current role</span>
-          <div>
-            <h3>Co-ordinator, Software Innovations · IIC @ VIT</h3>
-            <p>
-              Built the club's recruitment system (application form + admin review dashboard) and a Technology
-              Readiness Level assessment portal. Planning the 2026 Innovation Workshop Series: 13 hands-on workshops
-              for 50 members in rotating teams of five, from robotics &amp; sensors to machine learning and open-source
-              contribution.
-            </p>
-          </div>
-        </li>
-        <li>
-          <span class="when">Ongoing</span>
-          <div>
-            <h3>Visual Bloggers' Club &amp; E-Cell · VIT</h3>
-            <p>
-              Designed club merch and logo, and organised quiz events including Tech Tussle, the Human Rights Day Quiz
-              and the Anti-Corruption Day Quiz.
-            </p>
-          </div>
-        </li>
-        <li>
-          <span class="when">Dec 2023</span>
-          <div>
-            <h3>Where it started: Hypernic</h3>
-            <p>A Python backup/transfer script with a server-monitoring stack &mdash; the first project that led to everything above.</p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <!-- MORE PROJECTS -->
-    <section id="more" class="wrap section">
-      <header class="section-head">
-        <p class="eyebrow">03 — Also built</p>
-        <h2>Smaller projects, coursework and experiments</h2>
-      </header>
-      <div class="grid">
-        <article class="card"><h3>MediTrack</h3><p>Hospital database system for the Database Systems course (BCSE302L); team of two, frontend in progress.</p><span class="mono">SQL · DBMS</span></article>
-        <article class="card"><h3>FFCS Scheduler</h3><p>VIT course-registration clash-detection system with a C++ backend and MySQL.</p><span class="mono">C++ · MySQL</span></article>
-        <article class="card"><h3>PolicySaathi</h3><p>AI-powered site that helps Indian users find government schemes and subsidies they're eligible for.</p><span class="mono">AI · Web</span></article>
-        <article class="card"><h3>Disaster Alert App</h3><p>Low-bandwidth web app with live location, shelter data and routing for emergencies.</p><span class="mono">Web · Geolocation</span></article>
-        <article class="card"><h3>HLS Streaming &amp; Tracking</h3><p>HLS video player with usage tracking on Node/Express + MongoDB, backed by object storage for large libraries.</p><span class="mono">Node · MongoDB · HLS</span></article>
-        <article class="card"><h3>Distributed Scraper</h3><p>FastAPI + WebSocket scraping system with PostgreSQL and Redis coordinating workers.</p><span class="mono">FastAPI · Redis · Postgres</span></article>
-        <article class="card"><h3>Aiden — Discord bot</h3><p>Discord.js bot with Gemini integration and MongoDB conversation logging.</p><span class="mono">Discord.js · Gemini</span></article>
-        <article class="card"><h3>Multilingual Marketplace</h3><p>E-commerce preview with a multi-language UI and a Gemini-powered chatbot buyer experience.</p><span class="mono">Gemini · Frontend</span></article>
-        <article class="card"><h3>TOC Automata Simulator</h3><p>Theory of Computation web app combining automata simulation with a CYK parser.</p><span class="mono">Web · Automata</span></article>
-        <article class="card"><h3>Smart Elevator &amp; Macro Pad</h3><p>Digital System Design coursework on FRDM-MCXN947 and Raspberry Pi Pico, plus a smart waste-bin design.</p><span class="mono">Embedded · Verilog</span></article>
-        <article class="card"><h3>OCI Free-Tier Provisioner</h3><p>Raw REST API script for provisioning free-tier ARM instances on Oracle Cloud.</p><span class="mono">Python · REST</span></article>
+        </div>
       </div>
     </section>
 
-    <!-- SKILLS -->
-    <section id="skills" class="wrap section">
-      <header class="section-head">
-        <p class="eyebrow">04 — Skills</p>
-        <h2>What I work with</h2>
-      </header>
-      <div class="skills">
-        <div><h3>Languages</h3><p>Python, JavaScript / TypeScript, Java, C, C++, C#, SQL, Bash, PowerShell</p></div>
-        <div><h3>Backend &amp; data</h3><p>Node.js, FastAPI, Express, PostgreSQL, MongoDB, MySQL, Redis, ClickHouse, Appwrite</p></div>
-        <div><h3>Infrastructure</h3><p>Linux administration, Docker / Compose / Swarm, Dokploy, Traefik, Cloudflare (Tunnel, R2), Tailscale, NetBird, Authentik</p></div>
-        <div><h3>AI / ML</h3><p>LLM fine-tuning (Unsloth, TRL), vLLM, LoRA, prompt evaluation, Langfuse, PostHog, Grafana</p></div>
-        <div><h3>Embedded &amp; other</h3><p>Verilog, Cortex-M33 (NXP MCX), Raspberry Pi Pico, Godot, 3D printing</p></div>
-        <div><h3>Education</h3><p>B.Tech CSE, specialisation in AI &amp; Data Engineering — VIT Vellore (2024–2028). Google AI Essentials (Coursera).</p></div>
+    <div id="work">
+      <!-- INFRASTRUCTURE -->
+      <section class="chapter yellow">
+        <div class="wrap">
+          <div class="chapter-head">
+            <h2>HexoForge: a platform stack I host, run and repair myself</h2>
+            <p>A bare-metal deployment platform with single sign-on across its services, a self-hosted mesh VPN, automated backups and central logging.</p>
+          </div>
+
+          <figure class="topology">
+            <figcaption>How a request reaches a service</figcaption>
+            <ol class="route">
+              <li><b>Cloudflare Tunnel</b><span>Ingress</span></li>
+              <li><b>Traefik</b><span>Routing</span></li>
+              <li><b>Docker Swarm</b><span>Run with Dokploy</span></li>
+              <li><b>Authentik</b><span>Sign-on, OIDC and SAML</span></li>
+            </ol>
+            <ul class="services" aria-label="Services behind single sign-on">
+              <li>Vaultwarden</li><li>Forgejo</li><li>LiteLLM</li><li>Beszel</li><li>NetBird</li>
+            </ul>
+            <p class="under"><span><b>Backups</b> MinIO</span><span><b>Logs</b> Grafana, Loki, Promtail</span></p>
+          </figure>
+
+          <div class="split">
+            <div>
+              <h3>What broke, and how I fixed it</h3>
+              <dl class="faults">
+                <div><dt>Docker network corruption</dt><dd>Recovered with a full Swarm re-initialisation.</dd></div>
+                <div><dt>Packet loss in the tunnel</dt><dd>Forced HTTP/2 transport.</dd></div>
+                <div><dt>Mesh VPN trouble</dt><dd>Untangled NetBird DNS and ICE issues.</dd></div>
+                <div><dt>Undelivered email</dt><dd>Restored deliverability under DMARC enforcement.</dd></div>
+              </dl>
+            </div>
+            <div>
+              <h3>Shared Windows Server 2025 host</h3>
+              <p>A remote desktop server for a group of users, extended past the default two-session limit, with LDAP sign-in through Authentik (pGina) and monitoring scripts. The migration included repairing broken NTFS permissions to recover user profiles.</p>
+              <a class="btn btn-dark" href="#contact" data-plug="infra">Talk to me about infrastructure</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI -->
+      <section class="chapter pink">
+        <div class="wrap">
+          <div class="chapter-head">
+            <h2>Fine-tuning a 12B model, then serving it</h2>
+            <p>I fine-tuned Gemma 4 12B on about 530 call transcripts across an 8×H200 cluster with Unsloth. The LoRA adapters are served through vLLM on a GH200 box.</p>
+          </div>
+
+          <figure class="loss">
+            <figcaption>Training loss</figcaption>
+            <div class="bar start"><span>Start</span><i></i><b>2.56</b></div>
+            <div class="bar end"><span>End</span><i></i><b>0.22</b></div>
+          </figure>
+
+          <div class="split">
+            <div>
+              <h3>Choosing the hardware</h3>
+              <p>I compared H100 SXM and GH200 for a 32B support chatbot, and tracked the ARM tooling gaps that come with GH200, with LLaMA-Factory as the alternative to Unsloth. The serving box has 96 GB of GPU memory and 3.5 TB of NVMe for models.</p>
+            </div>
+            <div>
+              <h3>Mortgage-screening assistant</h3>
+              <p>For a US mortgage lender, I iterated the system prompt against automated evaluation runs, using an LLM judge and an auto-grader. That targeted three failures: refusing to discuss rates, mishandling opt-outs, and collapsing suggestions.</p>
+              <p>Traces go to self-hosted Langfuse and PostHog, with Grafana dashboards over ClickHouse.</p>
+              <a class="btn btn-dark" href="#contact" data-plug="ai">Talk to me about AI</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BACKEND -->
+      <section class="chapter sky">
+        <div class="wrap backend">
+          <div class="chapter-head">
+            <h2>Hexo: Meta ads data in, Excel reports out</h2>
+            <p>A marketing analytics platform on self-hosted Appwrite. It pulls campaign data and video assets from the Meta Marketing API and generates the reports automatically.</p>
+            <p>When Appwrite 1.8.0’s SDK mishandled <code>equal</code> filters, I worked around it by fetching all rows and filtering in memory.</p>
+            <a class="btn btn-dark" href="#contact" data-plug="backend">Talk to me about a backend</a>
+          </div>
+          <ol class="flow" aria-label="Data flow">
+            <li><b>Meta Marketing API</b><span>Insights, creatives, video</span></li>
+            <li><b>Appwrite</b><span><code>meta_insights</code> <code>ad_creative</code> <code>ad_summary</code></span></li>
+            <li><b>Excel report</b><span>Generated with Python</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- HARDWARE + GAME -->
+      <section class="chapter night">
+        <div class="wrap">
+          <figure class="clock">
+            <svg id="clock" viewBox="-8 -8 616 182" aria-hidden="true"></svg>
+            <figcaption>It’s <b id="now">this time</b> in Vellore, where I am. This is how my desk clock concept would look.</figcaption>
+          </figure>
+          <div class="split">
+            <div>
+              <h2>Concept: a desk clock with vacuum fluorescent tubes</h2>
+              <p>I designed it around an NXP FRDM-MCXN947 board and a DS3231 real-time clock, in a 3D-printed enclosure. Nixie tubes are hard to source in India, so I moved the design to VFD tubes. It hasn’t been built, because I couldn’t get the parts.</p>
+            </div>
+            <div>
+              <h2>A data-center tycoon game</h2>
+              <p>Place racks, run cables through switches and patch panels, and manage cooling, power, contracts and staff. I’m rebuilding it from scratch in Godot, with Steam as the target.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="plain" id="more">
+      <div class="wrap">
+        <h2>Also built</h2>
+        <ul class="index">
+          <li><h3>Distributed Scraper</h3><p>Scraping system with workers coordinated through PostgreSQL and Redis.</p><span>FastAPI, WebSocket</span></li>
+          <li><h3>HLS Streaming &amp; Tracking</h3><p>Video player with usage tracking, backed by object storage for large libraries.</p><span>Node, MongoDB</span></li>
+          <li><h3>Disaster Alert App</h3><p>Low-bandwidth web app with live location, shelter data and routing for emergencies.</p><span>Web, geolocation</span></li>
+          <li><h3>FFCS Scheduler</h3><p>Detects timetable clashes for VIT course registration.</p><span>C++, MySQL</span></li>
+          <li><h3>Aiden</h3><p>Discord bot with Gemini integration and conversation logging.</p><span>Discord.js, MongoDB</span></li>
+          <li><h3>MediTrack</h3><p>Hospital database for a course project, built in a team of two. Frontend in progress.</p><span>SQL</span></li>
+          <li><h3>Automata Simulator</h3><p>Theory of Computation web app that combines automata simulation with a CYK parser.</p><span>Web</span></li>
+          <li><h3>Smart Elevator &amp; Macro Pad</h3><p>Digital design coursework on FRDM-MCXN947 and Raspberry Pi Pico, plus a smart waste-bin design.</p><span>Embedded</span></li>
+          <li><h3>OCI Free-Tier Provisioner</h3><p>Script that provisions free ARM instances on Oracle Cloud through the raw REST API.</p><span>Python</span></li>
+        </ul>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="wrap section contact">
-      <header class="section-head">
-        <p class="eyebrow">05 — Contact</p>
-        <h2>Let's build something.</h2>
-        <p class="lede">Open to internships and collaborations in backend, infrastructure and applied AI.</p>
-      </header>
-      <ul class="links">
-        <!-- TODO: replace the three hrefs below with your real links -->
-        <li><a href="mailto:kartikayagarwal10@gmail.com">Email <span>→</span></a></li>
-        <li><a href="https://github.com/kartikay-agarwal" target="_blank" rel="noopener">GitHub <span>↗</span></a></li>
-        <li><a href="https://www.linkedin.com/in/kartikay-agarwal-15b230332/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a></li>
-      </ul>
+    <section class="plain" id="experience">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <ol class="roles">
+          <li><h3>Head of Operations, HexoForge</h3><span>Current</span><p>I run operations for the self-hosted infrastructure and software venture: the platform behind its client deployments, identity and access, monitoring, backups and incident response.</p></li>
+          <li><h3>Co-ordinator, Software Innovations, IIC at VIT</h3><span>Current</span><p>I built the club’s recruitment system and a Technology Readiness Level assessment portal. The role also covers planning the 2026 Innovation Workshop Series: 13 hands-on workshops for 50 members, from robotics to machine learning.</p></li>
+          <li><h3>Visual Bloggers’ Club, VIT</h3><span>Ongoing</span><p>I designed the club’s merch and logo, and organised quiz events including Tech Tussle.</p></li>
+          <li><h3>Hypernic, the first project</h3><span>Dec 2023</span><p>A Python backup and transfer script with server monitoring. It led to everything above.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="plain" id="skills">
+      <div class="wrap">
+        <h2>Skills and education</h2>
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>Python, JavaScript, TypeScript, Java, C, C++, SQL, Bash, PowerShell</dd></div>
+          <div><dt>Backend and data</dt><dd>Node.js, FastAPI, Express, PostgreSQL, MongoDB, MySQL, Redis, ClickHouse, Appwrite</dd></div>
+          <div><dt>Infrastructure</dt><dd>Linux, Docker, Compose, Swarm, Dokploy, Traefik, Cloudflare Tunnel and R2, Tailscale, NetBird, Authentik</dd></div>
+          <div><dt>AI and ML</dt><dd>PyTorch, Unsloth, LoRA, vLLM, prompt evaluation, Langfuse, PostHog, Grafana</dd></div>
+          <div><dt>Embedded and other</dt><dd>Embedded C, Raspberry Pi Pico, Godot, 3D printing</dd></div>
+          <div><dt>Education</dt><dd>B.Tech in Computer Science, AI and Data Engineering, VIT Vellore, 2024–2028. Google AI Essentials, Coursera.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Tell me what you’re building.</h2>
+          <p class="lede">I’m open to internships, freelance projects and collaborations in backend, infrastructure and applied AI.</p>
+          <ul class="direct">
+            <li><a href="mailto:kartikayagarwal10@gmail.com">kartikayagarwal10@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/kartikay-agarwal-15b230332/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/kartikay-agarwal" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </div>
+        <form id="brief" class="brief">
+          <fieldset>
+            <legend>What do you need?</legend>
+            <label class="sky"><input type="checkbox" value="backend"><span>Backend</span></label>
+            <label class="yellow"><input type="checkbox" value="infra"><span>Infrastructure</span></label>
+            <label class="pink"><input type="checkbox" value="ai"><span>AI / LLM</span></label>
+            <label class="orange"><input type="checkbox" value="role"><span>I’m hiring</span></label>
+          </fieldset>
+          <label class="field" for="message">Your message</label>
+          <textarea id="message" rows="9">Hi Kartikay,
+
+I saw your portfolio and would like to talk.</textarea>
+          <div class="box-actions">
+            <button class="btn btn-dark" type="submit">Open in email app</button>
+            <a class="btn btn-line" id="gmail" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;to=kartikayagarwal10@gmail.com">Open in Gmail</a>
+            <button class="btn btn-line" type="button" data-copy="message">Copy message</button>
+          </div>
+          <p class="hint">Nothing is sent until you press send in your own email.</p>
+        </form>
+      </div>
     </section>
   </main>
 
-  <footer class="wrap foot">
-    <p>© <span id="year">2026</span> Kartikay Agarwal</p>
-    <p><a href="#top">Back to top ↑</a></p>
+  <footer class="foot">
+    <div class="wrap"><p>© <span id="year">2026</span> Kartikay Agarwal</p><a href="#top">Back to top</a></div>
   </footer>
-
-  <script src="script.js" defer></script>
+  <p class="toast" id="toast" role="status"></p>
 </body>
 </html>
